@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포토클린(PhotoClean) 개인정보처리방침</title>
+<style>
+  :root{--bg:#F2EFE8;--card:#FFFDF8;--ink:#191C1F;--ink2:#5F676F;--line:#DDD6C7;--accent:#0B7F63;--accent-soft:#E3F4EE;--danger-soft:#F7E3DF;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,sans-serif;line-height:1.7;word-break:keep-all}
+  .wrap{max-width:820px;margin:0 auto;padding:28px 18px 64px}
+  header{padding:10px 0 22px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;color:var(--accent)}
+  .brand .dot{width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+  h1{font-size:28px;line-height:1.3;margin:18px 0 8px;letter-spacing:-.02em}
+  .meta{color:var(--ink2);font-size:13.5px}
+  .lede{margin-top:16px;padding:16px 18px;border-radius:18px;background:var(--accent-soft);border:1px solid #BDE5D7;font-size:14.5px}
+  .lede b{color:var(--accent)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 22px 6px;margin-top:18px}
+  h2{font-size:18px;margin:22px 0 8px;letter-spacing:-.01em}
+  h2:first-child{margin-top:0}
+  p{margin:8px 0;font-size:14.5px;color:var(--ink)}
+  ul{margin:8px 0 10px;padding-left:20px}
+  li{font-size:14.5px;margin:5px 0}
+  .muted{color:var(--ink2)}
+  table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+  th{background:#F7F4EC;font-weight:700}
+  code{background:#F2EFE8;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:12.5px}
+  .warn{background:var(--danger-soft);border:1px solid #E8BFB8;border-radius:14px;padding:12px 14px;font-size:13.5px}
+  .ok{color:var(--accent);font-weight:700}
+  footer{margin-top:22px;color:var(--ink2);font-size:12.5px;text-align:center}
+  a{color:var(--accent)}
+  @media (max-width:520px){h1{font-size:24px}.card{padding:18px 16px 4px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot">포</span> 포토클린 (PhotoClean)</div>
+    <h1>개인정보처리방침</h1>
+    <div class="meta">시행일: 2026년 12월 19일 · 버전 1.0 · 적용 앱: 포토클린(패키지명 <code>com.photoclean.app</code>, Android)</div>
+  </header>
+
+  <div class="lede">
+    <b>포토클린은 어떤 개인정보도 수집하지 않으며, 어떤 사진·동영상도 기기 밖으로 전송하지 않습니다.</b>
+    계정·로그인·서버가 없고, 앱은 매니페스트에 <code>INTERNET</code>(인터넷) 권한을 선언하지 않습니다.
+    광고 SDK·분석 SDK·추적 SDK 도 포함되어 있지 않습니다. 따라서 수집 항목, 이용 목적, 제3자 제공, 국외 이전, 보유 기간이 모두 "없음"입니다.
+  </div>
+
+  <div class="card">
+    <h2>1. 수집하는 개인정보</h2>
+    <p>포토클린(이하 "앱")은 다음을 포함하여 <b>어떠한 개인정보도 수집·저장·전송하지 않습니다.</b></p>
+    <ul>
+      <li>회원 가입·로그인·계정 없음 (이름, 이메일, 전화번호, 주소 등을 받지 않음)</li>
+      <li>위치 정보를 요청하지 않으며, 사진 EXIF 의 GPS 위치 정보도 읽지 않음</li>
+      <li>연락처, 통화 기록, 문자, 카메라, 마이크, 캘린더 권한 없음</li>
+      <li>광고 식별자(ADID)·기기 식별자·앱 이용 기록·분석 데이터 수집 없음</li>
+      <li>서버가 없으며, 인터넷(네트워크) 권한 자체를 선언하지 않아 기술적으로 외부 전송이 불가능함</li>
+    </ul>
+
+    <h2>2. 사진·동영상 접근 권한과 처리 방식</h2>
+    <p>앱은 정리 후보를 찾기 위해 다음 <b>읽기 전용</b> 권한만 요청합니다.</p>
+    <table>
+      <thead><tr><th>권한</th><th>대상 버전</th><th>사용 목적</th></tr></thead>
+      <tbody>
+        <tr><td><code>READ_MEDIA_IMAGES</code></td><td>Android 13 이상</td><td>기기 안 사진 목록·파일 크기·해상도·촬영일시 읽기</td></tr>
+        <tr><td><code>READ_MEDIA_VIDEO</code></td><td>Android 13 이상</td><td>기기 안 동영상 목록·파일 크기·재생 길이 읽기</td></tr>
+        <tr><td><code>READ_MEDIA_VISUAL_USER_SELECTED</code></td><td>Android 14 이상</td><td>사용자가 "선택한 사진만 허용"을 고른 경우, 선택한 사진만 읽기</td></tr>
+        <tr><td><code>READ_EXTERNAL_STORAGE</code> (maxSdkVersion=32)</td><td>Android 12L 이하</td><td>기기 안 사진·동영상 읽기</td></tr>
+      </tbody>
+    </table>
+    <p>사진·동영상에서 읽는 정보는 <b>파일 이름, 파일 크기, 해상도, 촬영 일시, 폴더 경로, 재생 길이(동영상)</b> 뿐입니다. 중복·연사 판별을 위한 지각 해시(dHash)와 선명도 점수 계산은 <b>기기 안에서만</b> 이루도며, 계산 결과도 기기 밖으로 나가지 않습니다.</p>
+    <p>또한 사용자가 직접 사진을 고르는 "사진 골라서 불러오기"(Android 시스템 사진 선택기)를 사용할 수 있으며, 이 경우 선택한 사진만 앱에 전달됩니다.</p>
+    <p>Google Play 의 1회성 인앱 결제(정식 버전)를 위해 Billing Library 가 <code>com.android.vending.BILLING</code>(Google Play 전용 서명 권한)을 선언합니다. 이는 결제 상태 확인 목적으로만 쓰이며 사진·동영상에 접근하지 않습니다. Billing Library 가 자동으로 병합하는 네트워크 권한(<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)은 매니페스트 병합 단계에서 <b>제거</b>되어 최종 앱에는 존재하지 않습니다. 실제 네트워크 처리는 Google Play 스토어 앱이 담당합니다.</p>
+
+    <h2>3. 기기에 저장되는 정보 (로컬 저장)</h2>
+    <p>다음 정보는 <b>기기 내부의 앱 전용 저장 공간에만</b> 저장되며 외부로 전송되지 않습니다.</p>
+    <ul>
+      <li>검토 중인 항목별 결정(보관 / 휴지통 담기), 검토 순서와 현재 위치, 화면 단계</li>
+      <li>스캔 결과 스냅샷(파일 이름·크기·해상도·촬영일시·후보 이유 등) — 앱을 닫았다 열어도 이어서 정리하기 위함</li>
+      <li>정식 버전 구매 여부(기기 내 표시용이며, 실제 구매 상태는 Google Play 구매 내역으로 확인)</li>
+    </ul>
+    <p>이 정보는 앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 함께 삭제됩니다. 앱은 백업을 끄고(<code>allowBackup=false</code>) 설치되어 기기 밖으로 백업되지 않습니다.</p>
+
+    <h2>4. 사진·동영상의 삭제 방식</h2>
+    <ul>
+      <li>앱은 <b>자동으로 아무것도 삭제하지 않습니다.</b> 정리는 항상 ① 스와이프(검토 목록에 담기) → ② 휴지통 검토 화면(1.4초 길게 누르기) → ③ 휴대폰(OS)의 삭제 확인창 순서를 거칩니다.</li>
+      <li>Android 11 이상에서는 시스템의 <code>MediaStore.createTrashRequest()</code> 로 <b>휴대폰 휴지통(30일 동안 복구 가능)</b>으로 보냅니다.</li>
+      <li>"지금 바로 공간 비우기"를 선택한 경우에만 앱 확인 대화상자와 OS 확인창을 거쳐 <code>MediaStore.createDeleteRequest()</code> 로 영구 삭제합니다. 이 단계는 되돌릴 수 없음을 화면에 명시합니다.</li>
+      <li>Android 10 이하에는 시스템 휴지통 기능이 없으며, 화면에 안내한 뒤 OS 삭제 확인을 거쳐 영구 삭제만 시도합니다.</li>
+      <li>삭제 요청은 사용자가 현재 세션에서 직접 담은 항목에만 적용됩니다. 갤러리 전체를 대상으로 하는 자동 삭제·일괄 동작은 없습니다.</li>
+    </ul>
+
+    <h2>5. 제3자 제공 및 처리 위탁</h2>
+    <p>앱은 수집하는 정보가 없으므로 제3자에게 제공하거나 처리를 위탁하는 정보가 없습니다. 광고·분석· crash 리포트 등 외부 SDK 를 사용하지 않습니다.</p>
+
+    <h2>6. 인앱 결제 (정식 버전)</h2>
+    <ul>
+      <li>정식 버전은 <b>9,900원 1회 결제(구독 없음, 자동 갱신 없음)</b>이며, 결제는 Google Play 결제 시스템을 통해 처리됩니다.</li>
+      <li>앱은 결제 수단 정보(카드 번호 등)를 받거나 저장하지 않습니다. 결제 처리와 관련된 정보는 Google 의 개인정보처리방침(<a href="https://policies.google.com/privacy?hl=ko" rel="noopener">policies.google.com/privacy</a>)에 따라 Google 이 처리합니다.</li>
+      <li>앱은 Google Play Billing 을 통해 "구매했는지 여부"만 확인합니다.</li>
+    </ul>
+
+    <h2>7. 국외 이전</h2>
+    <p>앱은 정보를 수집하거나 전송하지 않으므로 국외로 이전하는 개인정보가 없습니다.</p>
+
+    <h2>8. 정보주체의 권리와 행사 방법</h2>
+    <ul>
+      <li>사진·동영상 접근 권한은 언제든지 <b>기기 설정 → 앱 → 포토클린 → 권한</b>에서 철회할 수 있습니다. 철회하면 앱은 사진을 읽지 못합니다.</li>
+      <li>앱 내 저장 정보는 <b>기기 설정 → 앱 → 포토클린 → 저장공간 → 데이터 삭제</b> 또는 앱 삭제로 즉시 지울 수 있습니다.</li>
+      <li>계정이 없으므로 별도의 열람·정정·삭제 요청 절차가 필요하지 않습니다.</li>
+    </ul>
+
+    <h2>9. 아동의 개인정보</h2>
+    <p>앱은 만 13세 미만 아동을 주 대상으로 하지 않으며, 아동으로부터 개인정보를 수집하지 않습니다.</p>
+
+    <h2>10. 개인정보의 안전성 확보 조치</h2>
+    <ul>
+      <li>수집·전송 자체를 하지 않는 설계(인터넷 권한 미선언, 서버 없음, 광고·분석 SDK 없음)</li>
+      <li>사진·동영상 접근은 읽기 권한으로 한정하고, 위치 정보는 읽지 않음</li>
+      <li>모든 분석·저장은 기기 내부에서만 수행</li>
+    </ul>
+
+    <h2>11. 개인정보처리방침의 변경</h2>
+    <p>이 방침이 변경되는 경우 앱 업데이트 및 이 페이지를 통해 변경 내용과 시행일을 사전에 공지합니다. 중요한 변경이 있는 경우 앱 첫 화면 또는 업데이트 안내에 표시합니다.</p>
+
+    <h2>12. 문의처</h2>
+    <p>개발자: 이경근 (포토클린 개발자)<br>
+       이메일: <b>kgnetworks@naver.com</b></p>
+    <p class="muted">※ 이 문서는 Google Play 개인정보처리방침 등록을 위해 공개 URL에 게시되어야 합니다.</p>
+  </div>
+
+  <footer>포토클린 (PhotoClean) · 광고 0 · 서버 0 · 계정 0 · 1회 결제 · 구독 없음</footer>
+</div>
+</body>
+</html>

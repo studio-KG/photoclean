@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Signing material — 절대 커밋하지 마세요
+keystore.properties
+*.jks
+*.keystore
+
+# Build outputs
+app/build/
+build/
+
+# 배포용 빌드 산출물(로컬 미리보기) — 저장소에 커밋하지 않음
+/dist/
